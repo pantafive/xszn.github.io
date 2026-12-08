@@ -108,6 +108,7 @@ Unfinished.
 - [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
 - [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 - [Frostline](https://yorben.me/frostline/) - Snow piles up on your windows. A little red plow comes to clear it / [github](https://github.com/Yvsleyen00941/Frostline)
+- [Fader](https://fader.pantafive.dev/) - Menu bar mixer with per-app volume and output device / [github](https://github.com/pantafive/fader)
 
 ### Windows utility
 
