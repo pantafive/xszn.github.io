@@ -233,6 +233,7 @@
 - [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
 - [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
 - [Knovum](https://madebyzan.github.io/knovum/) - Local-First Knowledge Management & AI Research Workspace / [github](https://github.com/madebyzan/knovum)
+- [Stenografista](https://stenografista.com/) - Call recorder for macOS with on-device transcripts, speaker labels and summaries / [github](https://github.com/pantafive/stenografista)
 
 ### Transcription software
 
